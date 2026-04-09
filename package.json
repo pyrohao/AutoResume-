@@ -1,0 +1,13 @@
+{
+  "name": "autoresume",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "build:frontend": "pnpm --filter frontend build",
+    "build": "pnpm --filter frontend build",
+    "lint:frontend": "pnpm --filter frontend lint"
+  }
+}
